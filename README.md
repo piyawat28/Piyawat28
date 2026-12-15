@@ -21,7 +21,5 @@
 </p>
 
 ## 🌐 ช่องทางติดต่อ
-
-- LinkedIn: [เพิ่มโปรไฟล์ของคุณ](https://www.linkedin.com/)
 - GitHub: [Piyawat28](https://github.com/Piyawat28)
-- อีเมล: [เพิ่มอีเมลของคุณ](mailto:your.email@example.com)
+- อีเมล: Piyawat.pai@ku.th
